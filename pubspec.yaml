@@ -1,0 +1,58 @@
+name: video_uniqualizer
+description: High-performance video processing app with GPU acceleration
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Video processing
+  video_player: ^2.7.0
+  ffmpeg_kit_flutter: ^6.1.0
+  flutter_ffmpeg: ^0.4.5
+  
+  # State management
+  riverpod: ^2.4.0
+  flutter_riverpod: ^2.4.0
+  
+  # Storage & file handling
+  path_provider: ^2.1.0
+  file_picker: ^5.4.0
+  flutter_local_notifications: ^17.0.0
+  
+  # Performance
+  ffi: ^2.1.0
+  isolate: ^2.0.3
+  
+  # UI
+  go_router: ^10.0.0
+  flutter_animate: ^4.2.0
+  cached_network_image: ^3.3.0
+  
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.0.0
+  get_it: ^7.6.0
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.0
+  freezed: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/effects/
+    - assets/shaders/
+  
+  plugins:
+    platform-channels:
+      video_processor:
+        androidPackage: com.uniqualizer.video_processor
+        iosPrefix: FP
